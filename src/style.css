@@ -1,0 +1,21 @@
+body {
+    background-color: rgb(195, 232, 253);
+}
+
+.post {
+    border: 1px solid red;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    margin: 10px 20px;
+    background-color: coral;
+}
+
+.title {
+    text-align: center;
+}
+
+.text {
+    margin: 5px;
+    text-align: center;
+}
